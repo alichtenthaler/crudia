@@ -1,0 +1,9 @@
+with-expecter: true
+packages:
+  github.com/alichtenthaler/crudia/internal/item:
+    interfaces:
+      repository:
+        config:
+          inpackage: true
+          filename: mock_repository.go
+          structname: MockRepository

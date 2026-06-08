@@ -1,0 +1,2 @@
+http_port: "8080"
+database_url: "postgres://crudia:crudia@localhost:5432/crudia?sslmode=disable"
