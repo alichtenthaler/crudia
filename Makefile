@@ -1,4 +1,4 @@
-.PHONY: run test mocks migrate-up migrate-down build
+.PHONY: run test mocks migrate-up migrate-down build docker-build docker-up docker-down docker-logs
 
 DATABASE_URL ?= postgres://crudia:crudia@localhost:5432/crudia?sslmode=disable
 MIGRATIONS_PATH = file://internal/migrations

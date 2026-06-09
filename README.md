@@ -40,6 +40,29 @@ make migrate-up
 make run
 ```
 
+## Run with Docker
+
+Requirements: Docker and Docker Compose.
+
+```bash
+# build and start postgres, migrations, and API
+docker compose up -d
+
+# health check
+curl http://localhost:8080/health
+
+# rebuild after code changes
+docker compose build && docker compose up -d
+
+# view API logs
+docker compose logs -f api
+
+# stop and remove containers
+docker compose down
+```
+
+Migrations run automatically via the `migrate` service on each `docker compose up`.
+
 ## API
 
 Base path: `/api/v1`
